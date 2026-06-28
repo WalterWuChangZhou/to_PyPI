@@ -1,0 +1,1 @@
+__ALL__ = ['my_function','my_var']
